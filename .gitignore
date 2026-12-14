@@ -1,0 +1,38 @@
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.vs/
+*.swp
+*~
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Build products and caches
+.pio/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+build/
+dist/
+out/
+coverage/
+*.zip
+
+# Local work
+scratch/
+tmp/
+temp/
+*.tmp
+*.log
